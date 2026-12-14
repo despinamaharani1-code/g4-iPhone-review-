@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Group 4 · iPhone Business Review — Despina Maharani</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
@@ -34,20 +35,21 @@
   <nav class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-gray-200">
     <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
-        <span class="font-bold text-base md:text-lg tracking-tight">Group 4 · iPhone Business Review</span>
+        <span class="font-bold text-base md:text-lg tracking-tight">GROUP 4 · iPhone Business Review</span>
         <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700">W15 Final</span>
       </div>
       <div class="hidden lg:flex items-center gap-5 text-xs font-medium text-gray-600">
         <a href="#financial-kpis" class="hover:text-black">Financial KPIs</a>
-        <a href="#revenue-costs" class="hover:text-black">Revenue & Costs</a>
-        <a href="#bmc-section" class="hover:text-black">Business Model Canvas</a>
-        <a href="#quarterly-trends" class="hover:text-black">Quarterly Trends</a>
-        <a href="#news-timeline" class="hover:text-black">News Timeline</a>
-        <a href="#videos-section" class="hover:text-black">D-ID & Animation</a>
+        <a href="#charts-section" class="hover:text-black">Charts</a>
+        <a href="#bmc-section" class="hover:text-black">Business Model</a>
+        <a href="#news-timeline" class="hover:text-black">News Trends</a>
+        <a href="#team-section" class="hover:text-black">Team</a>
+        <a href="#videos-section" class="hover:text-black">Videos</a>
+        <a href="#glossary-section" class="hover:text-black">Glossary</a>
         <a href="#ai-agent" class="hover:text-black">AI Agent</a>
       </div>
       <div class="text-xs md:text-sm font-medium text-gray-700">
-        Presented by <span class="font-bold text-black">Despina Maharani</span>
+        By <span class="font-bold text-black">Despina Maharani</span>
       </div>
     </div>
   </nav>
@@ -55,13 +57,13 @@
   <!-- Hero Section -->
   <header class="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-800 text-white py-16 px-4">
     <div class="max-w-5xl mx-auto text-center">
-      <p class="text-xs uppercase tracking-[0.2em] text-blue-400 font-semibold mb-3">BNA-EMI Group 4 • Strategic & Financial Case Study</p>
+      <p class="text-xs uppercase tracking-[0.2em] text-blue-400 font-semibold mb-3">BNA-EMI Group 4 • Apple Case Study (FY2024–FY2026)</p>
       <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4">The business behind iPhone.</h1>
       <p class="text-slate-300 max-w-2xl mx-auto text-sm md:text-base leading-relaxed mb-7">
-        Connecting Apple's Business Model Canvas to FY2024–FY2026 Form 10-K financial figures, quarterly supply-demand dynamics, verified news evidence, team D-ID briefings, and a live AI Financial Analyst Agent.
+        Trace every figure and story: connecting Apple's Business Model Canvas to FY2024–FY2026 Form 10-K financial figures, interactive charts, news evidence, team D-ID videos, and a live AI Financial Analyst Agent.
       </p>
       <div class="flex flex-wrap justify-center gap-3">
-        <a href="#financial-kpis" class="px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-500 text-xs font-semibold transition">Explore Financial KPIs</a>
+        <a href="#financial-kpis" class="px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-500 text-xs font-semibold transition">Financial KPIs & Charts</a>
         <a href="#videos-section" class="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-xs font-semibold transition">6 D-ID Videos & Animation</a>
         <a href="#ai-agent" class="px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold transition">Launch G4 AI Agent</a>
       </div>
@@ -70,7 +72,7 @@
 
   <main class="max-w-7xl mx-auto px-4 py-10 space-y-12">
 
-    <!-- SECTION 1: FINANCIAL KPIs (FY2024–FY2026) -->
+    <!-- 1. FINANCIAL KPIs (FY2024–FY2026) -->
     <section id="financial-kpis" class="space-y-4">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
         <div>
@@ -109,75 +111,44 @@
       </div>
     </section>
 
-    <!-- SECTION 2: REVENUE SOURCES & MAJOR COSTS (FY2026) -->
-    <section id="revenue-costs" class="apple-card p-6 md:p-8 space-y-6">
+    <!-- 2. INTERACTIVE CHARTS: REVENUE, COSTS & QUARTERLY NEWS TRENDS -->
+    <section id="charts-section" class="apple-card p-6 md:p-8 space-y-6">
       <div>
-        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">USD Billions Company-Wide</span>
-        <h2 class="text-2xl font-bold mt-1">Revenue sources & major costs. FY2026</h2>
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Data Visualization • Interactive Charts</span>
+        <h2 class="text-2xl font-bold mt-1">Revenue sources, major costs & quarterly news trends</h2>
         <p class="text-sm text-gray-600 mt-1">
-          Connect the BMC to financial figures by comparing key revenue sources with the costs of products, services, and innovation.
+          Visualizing FY2024–FY2026 financial structure (USD billions company-wide) alongside quarterly news topic momentum (2025 Q1–2026 Q3).
         </p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Revenue Breakdown -->
-        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-700">Revenue Sources (FY2026 Total: $478.83B)</h3>
-
-          <div>
-            <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>iPhone Hardware Revenue</span>
-              <span>$254.10B (53.1%)</span>
-            </div>
-            <div class="w-full bg-gray-200 rounded-full h-3">
-              <div class="bg-blue-600 h-3 rounded-full" style="width: 53.1%"></div>
-            </div>
+        <!-- Chart 1: Financial Breakdown -->
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-sm text-slate-800 mb-1">Revenue Sources & Major Cost Categories (FY2026, USD Billions)</h3>
+          <p class="text-xs text-gray-500 mb-4">Comparing iPhone & Services revenue against company-wide Products/Services Cost of Sales, R&D, and SG&A.</p>
+          <div class="h-64">
+            <canvas id="financialChart"></canvas>
           </div>
-
-          <div>
-            <div class="flex justify-between text-xs font-semibold mb-1">
-              <span>Services & Other Hardware (Mac, iPad, Wearables)</span>
-              <span>$224.73B (46.9%)</span>
-            </div>
-            <div class="w-full bg-gray-200 rounded-full h-3">
-              <div class="bg-indigo-500 h-3 rounded-full" style="width: 46.9%"></div>
-            </div>
-          </div>
-
-          <p class="text-[11px] text-gray-500 pt-2 border-t border-gray-200">
-            Services revenue includes Apple's broader business (+15.1% YoY growth). Gross profit margin across all segments reached 48.79%.
+          <p class="text-[11px] text-gray-500 mt-3">
+            *Cost categories (Products Cost of Sales, Services Cost of Sales, R&D Expense, SG&A Expense) are company-wide per Apple FY2026 Form 10-K.
           </p>
         </div>
 
-        <!-- Major Cost Categories -->
-        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
-          <h3 class="font-bold text-sm uppercase tracking-wider text-slate-700">Major Cost Categories (Company-Wide)</h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-            <div class="p-3.5 bg-white rounded-xl border border-gray-200">
-              <p class="font-bold text-gray-900">Products Cost of Sales</p>
-              <p class="text-gray-600 mt-1">Custom Apple Silicon, OLED displays, camera modules, and global assembly operations.</p>
-            </div>
-            <div class="p-3.5 bg-white rounded-xl border border-gray-200">
-              <p class="font-bold text-gray-900">Services Cost of Sales</p>
-              <p class="text-gray-600 mt-1">Cloud infrastructure, payment processing, content licensing, and App Store operations.</p>
-            </div>
-            <div class="p-3.5 bg-white rounded-xl border border-gray-200">
-              <p class="font-bold text-gray-900">R&D Expense</p>
-              <p class="text-gray-600 mt-1">Continuous innovation in Apple Intelligence, iOS 26, proprietary chips, and satellite communications.</p>
-            </div>
-            <div class="p-3.5 bg-white rounded-xl border border-gray-200">
-              <p class="font-bold text-gray-900">SG&A Expense</p>
-              <p class="text-gray-600 mt-1">Global Apple Retail stores, enterprise sales channels, marketing, and corporate administration.</p>
-            </div>
+        <!-- Chart 2: Quarterly News Trend Chart -->
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-sm text-slate-800 mb-1">Quarterly News Trend Distribution (2025 Q1 – 2026 Q3)</h3>
+          <p class="text-xs text-gray-500 mb-4">Tracking how Product & Tech, Financials, Supply Chain, and Regional news evolve over time.</p>
+          <div class="h-64">
+            <canvas id="trendChart"></canvas>
           </div>
-          <p class="text-[11px] text-gray-500 pt-1">
-            *These cost categories are company-wide and are not iPhone-only costs. Financial source: Apple FY2026 Form 10-K.
+          <p class="text-[11px] text-gray-500 mt-3">
+            *Merged news logs & quarterly trend dataset prepared by Group 4.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: BUSINESS MODEL CANVAS (9-BLOCK FRAMEWORK) -->
+    <!-- 3. BUSINESS MODEL CANVAS (9-BLOCK FRAMEWORK) -->
     <section id="bmc-section" class="apple-card p-6 md:p-8 space-y-5">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
         <div>
@@ -190,9 +161,7 @@
         </span>
       </div>
 
-      <!-- 5-Column Classic BMC Grid -->
       <div class="grid grid-cols-1 md:grid-cols-5 gap-3 text-xs">
-        <!-- Col 1: Key Partnerships -->
         <div class="bmc-neutral p-4 rounded-2xl flex flex-col justify-between">
           <div>
             <p class="font-bold uppercase text-slate-800 mb-2">Partnerships</p>
@@ -205,7 +174,6 @@
           </div>
         </div>
 
-        <!-- Col 2: Activities + Resources -->
         <div class="space-y-3">
           <div class="bmc-blue p-4 rounded-2xl">
             <p class="font-bold uppercase text-blue-900 mb-2">Activities</p>
@@ -225,7 +193,6 @@
           </div>
         </div>
 
-        <!-- Col 3: Value Proposition -->
         <div class="bmc-blue p-4 rounded-2xl flex flex-col justify-between">
           <div>
             <p class="font-bold uppercase text-blue-900 mb-2">Value Proposition</p>
@@ -238,7 +205,6 @@
           </div>
         </div>
 
-        <!-- Col 4: Relationships + Channels -->
         <div class="space-y-3">
           <div class="bmc-neutral p-4 rounded-2xl">
             <p class="font-bold uppercase text-slate-800 mb-2">Relationships</p>
@@ -256,7 +222,6 @@
           </div>
         </div>
 
-        <!-- Col 5: Target Audience -->
         <div class="bmc-blue p-4 rounded-2xl flex flex-col justify-between">
           <div>
             <p class="font-bold uppercase text-blue-900 mb-2">Target Audience</p>
@@ -269,7 +234,6 @@
         </div>
       </div>
 
-      <!-- Bottom Row: Cost Structure & Revenue Streams -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
         <div class="bmc-neutral p-4 rounded-2xl">
           <p class="font-bold uppercase text-slate-800 mb-1.5">Cost Structure</p>
@@ -282,46 +246,40 @@
       </div>
     </section>
 
-    <!-- SECTION 4: QUARTERLY TREND INTERPRETATION -->
-    <section id="quarterly-trends" class="apple-card p-6 md:p-8 space-y-5">
+    <!-- 4. QUARTERLY TREND INTERPRETATION & NEWS TIMELINE -->
+    <section id="news-timeline" class="apple-card p-6 md:p-8 space-y-6">
       <div>
-        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Supply Meets Demand • Strategic Implications</span>
-        <h2 class="text-2xl font-bold mt-1">Quarterly trend interpretation (2025–2026)</h2>
-        <p class="text-sm text-gray-600">See how topics change over time across product accessibility, premium differentiation, and component supply constraints.</p>
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Quarterly Trend Interpretation • Follow the Evidence</span>
+        <h2 class="text-2xl font-bold mt-1">Supply meets demand & verified news timeline (2025–2026)</h2>
       </div>
 
+      <!-- 4 Quarterly Summary Cards -->
       <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
           <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-bold">2025 Q1–Q2</span>
           <h3 class="font-bold text-sm mt-2">Product Accessibility & Services Surge</h3>
-          <p class="text-gray-600 mt-1">Launch of iPhone 16e broadens entry-tier reach while India procurement shifts mitigate China headwinds and Services surge.</p>
+          <p class="text-gray-600 mt-1">iPhone 16e broadens entry-tier reach while India procurement shifts mitigate China headwinds and Services surge.</p>
         </div>
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
           <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-bold">2025 Q3–Q4</span>
           <h3 class="font-bold text-sm mt-2">Premium Differentiation & Record Demand</h3>
-          <p class="text-gray-600 mt-1">3 billionth iPhone milestone and iPhone 17 Pro launch propel $27.5B Q4 profit and best-ever December quarter outlook.</p>
+          <p class="text-gray-600 mt-1">3 billionth iPhone milestone and iPhone 17 Pro launch propel $27.5B Q4 profit and record December quarter outlook.</p>
         </div>
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
           <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 font-bold">2026 Q1–Q2</span>
           <h3 class="font-bold text-sm mt-2">iPhone 17e & iOS 26 AI Ecosystem</h3>
-          <p class="text-gray-600 mt-1">iPhone 17e brings iOS 26 Apple Intelligence and satellite connectivity to mainstream buyers, sustaining strong upgrade demand.</p>
+          <p class="text-gray-600 mt-1">iPhone 17e brings iOS 26 Apple Intelligence and satellite connectivity to mainstream buyers, sustaining strong demand.</p>
         </div>
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
           <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold">2026 Q3</span>
           <h3 class="font-bold text-sm mt-2">Strong Demand vs. Constrained Supply</h3>
-          <p class="text-gray-600 mt-1">Record demand meets growing component supply constraints across iPhone, iPad, and Mac, highlighting supply-chain resilience.</p>
+          <p class="text-gray-600 mt-1">Record demand meets growing component supply constraints across iPhone, iPad, and Mac.</p>
         </div>
       </div>
-    </section>
 
-    <!-- SECTION 5: NEWS TIMELINE (ALL 14 ARTICLES FROM PDF) -->
-    <section id="news-timeline" class="apple-card p-6 md:p-8 space-y-6">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-gray-500">News Timeline • Follow the Evidence</span>
-          <h2 class="text-2xl font-bold mt-1">Complete Evidence Timeline (2025–2026)</h2>
-        </div>
-        <!-- Topic Filter Pills -->
+      <!-- Topic Filter Pills -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-gray-100">
+        <p class="text-xs font-bold uppercase text-gray-500">Filter Evidence Articles:</p>
         <div class="flex flex-wrap gap-1.5 text-xs" id="topicFilters">
           <button onclick="filterNews('All')" class="px-3 py-1.5 rounded-full bg-black text-white font-semibold">All topics</button>
           <button onclick="filterNews('Product & Tech')" class="px-3 py-1.5 rounded-full bg-gray-100 hover:bg-gray-200 font-medium">Product & Tech</button>
@@ -334,24 +292,87 @@
       <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- SECTION 6: TWO-MINUTE GROUP ANIMATION & ALL SIX D-ID VIDEOS -->
+    <!-- 5. SIX MEMBERS, ONE INTEGRATED REPORT & TEAM COLLABORATION -->
+    <section id="team-section" class="apple-card p-6 md:p-8 space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">GROUP 4</span>
+        <h2 class="text-2xl md:text-3xl font-bold mt-1">Six members, one integrated report.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-base">徐子淇 · Tracy</h3>
+          <p class="text-xs text-gray-500 mt-1">Student ID · 113212008</p>
+          <p class="text-xs text-gray-500">Department & year · IBS3</p>
+          <p class="text-xs font-semibold text-blue-700 mt-2">Build the SPA</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-base">林奕芸 · Leona</h3>
+          <p class="text-xs text-gray-500 mt-1">Student ID · 113212018</p>
+          <p class="text-xs text-gray-500">Department & year · IBS3</p>
+          <p class="text-xs font-semibold text-blue-700 mt-2">Deploy the webpage</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-base">林玫君 · Mei</h3>
+          <p class="text-xs text-gray-500 mt-1">Student ID · 114251014</p>
+          <p class="text-xs text-gray-500">Department & year · IPCM2</p>
+          <p class="text-xs font-semibold text-blue-700 mt-2">Collect 2025 news</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-blue-50 border-2 border-blue-300">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-base">馬秀銀 · Despina</h3>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-600 text-white">Site Version Owner</span>
+          </div>
+          <p class="text-xs text-gray-600 mt-1">Student ID · 114251020</p>
+          <p class="text-xs text-gray-600">Department & year · IPCM2</p>
+          <p class="text-xs font-semibold text-blue-800 mt-2">Interpret trends and integrate TP-DA</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-base">李玟靚 · Wendy</h3>
+          <p class="text-xs text-gray-500 mt-1">Student ID · 114251023</p>
+          <p class="text-xs text-gray-500">Department & year · IPCM2</p>
+          <p class="text-xs font-semibold text-blue-700 mt-2">Create quarterly news trend charts</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-base">恩佐 · 羅查 · Enzo</h3>
+          <p class="text-xs text-gray-500 mt-1">Student ID · 115112401</p>
+          <p class="text-xs text-gray-500">Department & year · IBS2</p>
+          <p class="text-xs font-semibold text-blue-700 mt-2">Collect 2026 news</p>
+        </div>
+      </div>
+
+      <!-- Team Collaboration Card -->
+      <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="font-bold text-lg mb-2">Team Collaboration</h3>
+        <p class="text-sm text-gray-700 leading-relaxed">
+          Mei and Enzo collected the 2025 and 2026 news using shared fields and tags. Wendy merged the logs and prepared quarterly trend data. Despina connected the trends to the BMC and integrated the TP-DA. Tracy brings the analysis, financial data and citations into this bilingual SPA. Leona handles deployment and checks the live webpage. The shared KB and chart tables connect these contributions into one report.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. PRESENTATION VIDEO (2-MIN GROUP ANIMATION) & ALL SIX D-ID VIDEOS -->
     <section id="videos-section" class="space-y-8">
-      <!-- Two-Minute Group Animation -->
+      <!-- Presentation Video / Two-Minute Group Animation -->
       <div class="apple-card p-6 md:p-8">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-purple-600">Team Deliverable • Video Showcase</span>
-            <h2 class="text-2xl font-bold mt-0.5">Two-Minute Group Animation</h2>
-            <p class="text-sm text-gray-500">Executive animated summary of Group 4's iPhone business model and financial performance.</p>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-600">PRESENTATION VIDEO</span>
+            <h2 class="text-2xl md:text-3xl font-bold mt-0.5">Our next chapter. (Two-Minute Group Animation)</h2>
+            <p class="text-sm text-gray-500">Group 4 presentation video summarizing Apple's iPhone business strategy and financial performance.</p>
           </div>
           <button onclick="updateAnimationLink()" class="px-4 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-700 transition">
             + Paste Group Animation Link
           </button>
         </div>
 
-        <div id="animationContainer" class="rounded-2xl bg-gray-100 border-2 border-dashed border-gray-300 p-8 text-center">
-          <p class="text-base font-semibold text-gray-700">⏳ Group animation video link will be added before the deadline (12/15 12:00)</p>
-          <p class="text-xs text-gray-500 mt-1">Click "+ Paste Group Animation Link" above once the 2-minute video URL is ready.</p>
+        <div id="animationContainer" class="rounded-2xl bg-blue-50/60 border-2 border-dashed border-blue-200 p-8 text-center">
+          <p class="text-base font-semibold text-gray-800">⏳ Group 4 presentation video (2-minute animation) link will be added before the deadline (12/15 12:00)</p>
+          <p class="text-xs text-gray-500 mt-1">Click "+ Paste Group Animation Link" above once the video link is ready.</p>
         </div>
       </div>
 
@@ -360,14 +381,30 @@
         <div class="mb-6">
           <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Individual Briefings • Version 2</span>
           <h2 class="text-2xl font-bold mt-0.5">All Six D-ID Member Videos</h2>
-          <p class="text-sm text-gray-500">AI avatar presentations from every member of Group 4.</p>
+          <p class="text-sm text-gray-500">AI avatar presentations from all six members of Group 4.</p>
         </div>
 
         <div id="didGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
       </div>
     </section>
 
-    <!-- SECTION 7: GROUP 4 AI BUSINESS AGENT -->
+    <!-- 7. INTERACTIVE GLOSSARY -->
+    <section id="glossary-section" class="apple-card p-6 md:p-8 space-y-5">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">INTERACTIVE GLOSSARY</span>
+        <h2 class="text-2xl md:text-3xl font-bold mt-1">Make the terms familiar.</h2>
+        <p class="text-sm text-gray-500">Click any term below to view its strategic and financial definition in the iPhone review.</p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5" id="glossaryButtons"></div>
+
+      <div id="glossaryDefinition" class="p-5 rounded-2xl bg-blue-50/70 border border-blue-200 text-sm text-gray-800">
+        <p class="font-bold text-blue-900 mb-1">Business Model Canvas</p>
+        <p>A strategic framework mapping how Apple creates, delivers, and captures value around the iPhone—linking hardware differentiation, Apple Silicon, iOS 26, and Services to revenue and cost structures.</p>
+      </div>
+    </section>
+
+    <!-- 8. GROUP 4 AI BUSINESS AGENT -->
     <section id="ai-agent" class="apple-card p-6 md:p-8">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
         <div>
@@ -391,7 +428,7 @@
           <div id="chatBox" class="p-4 space-y-3 h-72 overflow-y-auto text-sm">
             <div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100 max-w-md">
               <p class="font-semibold text-xs text-blue-600 mb-1">G4 AI Agent</p>
-              <p>Hello! I am Despina's Group 4 AI Analyst. Ask me about Apple's FY2026 revenue ($478.83B), iPhone revenue ($254.10B / 53.1%), gross margin (48.79%), BMC cost structure, or 2025–2026 supply constraints!</p>
+              <p>Hello! I am Despina's Group 4 AI Analyst. Ask me about Apple's FY2026 revenue ($478.83B), iPhone revenue ($254.10B / 53.1%), gross margin (48.79%), team roles, or 2025–2026 supply constraints!</p>
             </div>
           </div>
 
@@ -441,11 +478,74 @@
   </main>
 
   <footer class="border-t border-gray-200 py-6 text-center text-xs text-gray-500">
-    <p>Group 4 · iPhone Business Review (W15 Final Project) • Created by <strong class="text-gray-800">Despina Maharani</strong></p>
+    <p>Trace every figure and story • Group 4 · iPhone Business Review (W15 Final Project) • Created by <strong class="text-gray-800">Despina Maharani (馬秀銀)</strong></p>
   </footer>
 
   <script>
-    // Complete 14-Item News Timeline Data from Group 4 PDF
+    // 1. Render Interactive Charts (Chart.js)
+    function initCharts() {
+      const ctxFin = document.getElementById("financialChart").getContext("2d");
+      new Chart(ctxFin, {
+        type: "bar",
+        data: {
+          labels: ["Total Revenue", "iPhone Revenue", "Services & Other", "Gross Profit (~48.8%)"],
+          datasets: [{
+            label: "FY2026 (USD Billions)",
+            data: [478.83, 254.10, 224.73, 233.62],
+            backgroundColor: ["#0f172a", "#2563eb", "#6366f1", "#10b981"],
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: true, title: { display: true, text: "USD Billions" } }
+          }
+        }
+      });
+
+      const ctxTrend = document.getElementById("trendChart").getContext("2d");
+      new Chart(ctxTrend, {
+        type: "line",
+        data: {
+          labels: ["2025 Q1", "2025 Q2", "2025 Q3", "2025 Q4", "2026 Q1", "2026 Q2", "2026 Q3"],
+          datasets: [
+            {
+              label: "Product & Tech",
+              data: [2, 0, 2, 0, 1, 0, 0],
+              borderColor: "#2563eb",
+              backgroundColor: "#2563eb",
+              tension: 0.3
+            },
+            {
+              label: "Financials & Stock",
+              data: [0, 1, 1, 2, 0, 1, 0],
+              borderColor: "#10b981",
+              backgroundColor: "#10b981",
+              tension: 0.3
+            },
+            {
+              label: "Supply Chain & Region",
+              data: [1, 1, 0, 1, 0, 0, 1],
+              borderColor: "#f59e0b",
+              backgroundColor: "#f59e0b",
+              tension: 0.3
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { beginAtZero: true, ticks: { stepSize: 1 }, title: { display: true, text: "Articles Count" } }
+          }
+        }
+      });
+    }
+
+    // 2. Complete 14-Item News Timeline Data
     const newsItems = [
       { quarter: "2025 Q1", date: "2025-01-30", topic: "Region & Legal", source: "MarketWatch", title: "Apple reports sagging iPhone sales in China as first-quarter earnings barely beat Wall Street's expectations" },
       { quarter: "2025 Q1", date: "2025-02-19", topic: "Product & Tech", source: "Apple Newsroom", title: "Apple introduces iPhone 16e: a powerful new member of the iPhone 16 family" },
@@ -495,14 +595,51 @@
       });
     }
 
-    // 6 D-ID Videos Data
+    // 3. Interactive Glossary Data (from Screenshot)
+    const glossaryTerms = {
+      "Business Model Canvas": "A strategic framework mapping how Apple creates, delivers, and captures value around the iPhone—linking hardware differentiation, Apple Silicon, iOS 26, and Services to revenue and cost structures.",
+      "Target Audience": "The customer segments iPhone serves: Pro/enthusiast users buying flagship models (iPhone 17 Pro), mainstream value upgraders (iPhone 16e/17e), and global enterprise/emerging markets.",
+      "Revenue Streams": "How Apple generates cash inflows: iPhone hardware sales ($254.10B, 53.1% of FY2026 revenue) combined with high-margin recurring Services (+15.1% YoY growth).",
+      "Cost Structure": "Company-wide costs incurred to operate the business model: Products Cost of Sales, Services Cost of Sales, R&D Expense (chips & Apple Intelligence), and SG&A Expense.",
+      "Supply Chain": "Apple's global manufacturing and component sourcing network, highlighted by its strategic procurement shift to India and management of component supply constraints in 2026.",
+      "Gross Margin": "The percentage of revenue retained after deducting direct cost of sales—reaching 48.79% company-wide in FY2026 due to proprietary silicon and Services mix.",
+      "Operating Margin": "Profitability after subtracting both Cost of Sales and operating expenses (R&D and SG&A), reflecting Apple's pricing power and operational scale.",
+      "Year-over-year Growth": "Percentage change compared to the same fiscal period in the prior year, such as Apple Services achieving 15.1% YoY growth.",
+      "Ecosystem": "The tightly integrated network of Apple hardware (iPhone, Mac, iPad, Watch, AirPods), software (iOS 26), and digital services that increases customer retention."
+    };
+
+    function renderGlossary() {
+      const container = document.getElementById("glossaryButtons");
+      const terms = Object.keys(glossaryTerms);
+      container.innerHTML = terms.map((term, idx) => `
+        <button onclick="selectGlossary('${term}')" class="glossary-btn px-4 py-2 rounded-xl border text-xs font-semibold transition ${idx === 0 ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-800 border-gray-200 hover:border-blue-400'}">
+          ${term}
+        </button>
+      `).join("");
+    }
+
+    function selectGlossary(term) {
+      document.getElementById("glossaryDefinition").innerHTML = `
+        <p class="font-bold text-blue-900 mb-1">${term}</p>
+        <p>${glossaryTerms[term]}</p>
+      `;
+      document.querySelectorAll(".glossary-btn").forEach(btn => {
+        if (btn.textContent.trim() === term) {
+          btn.className = "glossary-btn px-4 py-2 rounded-xl border text-xs font-semibold transition bg-blue-600 text-white border-blue-600";
+        } else {
+          btn.className = "glossary-btn px-4 py-2 rounded-xl border text-xs font-semibold transition bg-white text-gray-800 border-gray-200 hover:border-blue-400";
+        }
+      });
+    }
+
+    // 4. All Six D-ID Videos
     const members = [
-      { id: 1, name: "Tracy", role: "Member 1", url: "https://youtu.be/-MraIQddTiA?si=32IF0xY02QJGEy72" },
-      { id: 2, name: "Enzo", role: "Member 2", url: "https://youtu.be/W0wWCHZtmLo" },
-      { id: 3, name: "Leona", role: "Member 3", url: "https://youtube.com/shorts/I-YKWen4Ri8?si=8RhmKDWhlGks38KF" },
-      { id: 4, name: "Despina Maharani", role: "Member 4 (Site Owner)", url: "https://youtu.be/MmSOMIJw_Mc?si=WVk0J5FA7BuJBLG6" },
-      { id: 5, name: "Wendy", role: "Member 5", url: "https://youtube.com/shorts/t87dGEuXyqI?si=Fwmo39BTH_0XdgsK" },
-      { id: 6, name: "Mei lin", role: "Member 6", url: "https://youtube.com/shorts/t87dGEuXyqI?si=Fwmo39BTH_0XdgsK" }
+      { id: 1, name: "Tracy (徐子淇)", role: "Member 1 • IBS3", url: "https://youtu.be/-MraIQddTiA?si=32IF0xY02QJGEy72" },
+      { id: 2, name: "Enzo (恩佐·羅查)", role: "Member 2 • IBS2", url: "https://youtu.be/W0wWCHZtmLo" },
+      { id: 3, name: "Leona (林奕芸)", role: "Member 3 • IBS3", url: "https://youtube.com/shorts/I-YKWen4Ri8?si=8RhmKDWhlGks38KF" },
+      { id: 4, name: "Despina Maharani (馬秀銀)", role: "Member 4 • IPCM2 (Site Owner)", url: "https://youtu.be/MmSOMIJw_Mc?si=WVk0J5FA7BuJBLG6" },
+      { id: 5, name: "Wendy (李玟靚)", role: "Member 5 • IPCM2", url: "https://youtube.com/shorts/t87dGEuXyqI?si=Fwmo39BTH_0XdgsK" },
+      { id: 6, name: "Mei lin (林玫君)", role: "Member 6 • IPCM2", url: "https://youtube.com/shorts/t87dGEuXyqI?si=Fwmo39BTH_0XdgsK" }
     ];
 
     function getEmbedUrl(url) {
@@ -551,7 +688,7 @@
       }
     }
 
-    // AI Agent Chat Logic
+    // 5. AI Agent Chat & Scheduled Reports
     function addMessage(sender, text, isUser = false) {
       const box = document.getElementById("chatBox");
       const msg = document.createElement("div");
@@ -572,7 +709,7 @@
       } else if (text.includes("supply") || text.includes("india") || text.includes("constraint")) {
         return "In 2025–2026, Apple shifted procurement toward India while navigating growing component supply constraints for iPhone, iPad, and Mac amid record iPhone 17 and iPhone 17e demand.";
       }
-      return "Based on Group 4's analysis, iPhone accounts for 53.1% ($254.10B) of Apple's $478.83B FY2026 revenue, anchoring a 48.79% gross margin and 15.1% Services growth.";
+      return "Based on Group 4's integrated report, iPhone accounts for 53.1% ($254.10B) of Apple's $478.83B FY2026 revenue, anchoring a 48.79% gross margin and 15.1% Services growth.";
     }
 
     function handleChat(e) {
@@ -604,7 +741,9 @@
       document.getElementById("reportEmail").value = "";
     }
 
+    initCharts();
     renderNews();
+    renderGlossary();
     renderVideos();
   </script>
 </body>
